@@ -1,0 +1,25 @@
+# MkDocs build output
+site/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# CRC credentials (never commit)
+pull-secret.json
+*.kubeconfig
+
+# Evidence dumps (large files)
+# evidence raw files tracked separately if needed
